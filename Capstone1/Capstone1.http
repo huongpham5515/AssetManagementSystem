@@ -1,0 +1,6 @@
+@Capstone1_HostAddress = http://localhost:5167
+
+GET {{Capstone1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
